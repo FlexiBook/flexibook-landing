@@ -1,0 +1,6 @@
+{
+  "buildCommand": "cd saa-s-landing-page && npm run build",
+  "outputDirectory": "saa-s-landing-page/.next",
+  "installCommand": "cd saa-s-landing-page && npm install",
+  "framework": "nextjs"
+}
